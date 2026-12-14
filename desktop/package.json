@@ -1,0 +1,16 @@
+{
+  "name": "ai-poc-validation-desktop-app",
+  "productName": "AI POC验证与技术决策智能体",
+  "private": true,
+  "version": "2.0.0",
+  "description": "AI杭州·超级智能体赛《AI POC验证与技术决策智能体》Windows 本地独立桌面应用（SQLite持久化 + 多模型同规格对比 + R6独立契约评估）",
+  "license": "UNLICENSED",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check electron/main.cjs && node --check electron/preload.cjs && node --check electron/backend-manager.cjs && node --test tests/desktop-lifecycle.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}

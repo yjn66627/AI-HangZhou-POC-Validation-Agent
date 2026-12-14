@@ -1,0 +1,64 @@
+:root {
+  /* Outer Deep Navy Atmospheric Shell */
+  --v12-navy-deep: #081225;
+  --v12-navy-mid: #0F2143;
+  --v12-navy-glow: #173366;
+  --v12-navy-border: rgba(148, 163, 184, 0.22);
+
+  /* Primary Royal / Deep Cobalt Brand Blues */
+  --v12-blue-step-top: #266AE8;
+  --v12-blue-step-bot: #1147B8;
+  --v12-blue-cta-top: #1653CA;
+  --v12-blue-cta-bot: #0B3A9B;
+  --v12-blue-cta-hover-top: #1B5EE0;
+  --v12-blue-cta-hover-bot: #0E43B3;
+  --v12-blue-accent: #1D5BD6;
+  --v12-blue-border: #2563EB;
+  --v12-blue-card-sel-top: #EDF4FF;
+  --v12-blue-card-sel-bot: #E3EEFF;
+  --v12-focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.18);
+
+  /* Cool Light Main Operational Panel */
+  --v12-panel-bg: #F7F9FD;
+  --v12-panel-hero-top: #E4EEFB;
+  --v12-panel-hero-bot: #F2F6FC;
+  --v12-card-bg: #FFFFFF;
+  --v12-card-muted: #F3F6FB;
+  --v12-border: #D5DFEC;
+  --v12-border-strong: #BCC9DC;
+  --v12-divider: #E2E9F3;
+
+  /* Typography Colors */
+  --v12-text-1: #0F172A;
+  --v12-text-2: #334155;
+  --v12-text-3: #64748B;
+  --v12-text-placeholder: #94A3B8;
+
+  /* Status & Functional Accents */
+  --v12-emerald: #10B981;
+  --v12-emerald-bg: #ECFDF5;
+  --v12-emerald-border: #6EE7B7;
+  --v12-emerald-text: #065F46;
+
+  --v12-amber-bg: #FEF3C7;
+  --v12-amber-pill: #FDE68A;
+  --v12-amber-border: #F59E0B;
+  --v12-amber-text: #92400E;
+
+  --v12-red: #DC2626;
+  --v12-red-bg: #FEF2F2;
+  --v12-red-border: #F87171;
+  --v12-red-text: #B91C1C;
+
+  /* Fonts */
+  --v12-font-sans: "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --v12-font-mono: "Cascadia Code", "JetBrains Mono", "Consolas", ui-monospace, monospace;
+
+  /* Radii & Shadows */
+  --v12-radius-panel: 15px;
+  --v12-radius-card: 11px;
+  --v12-radius-input: 8px;
+  --v12-radius-btn: 9px;
+  --v12-shadow-panel: 0 14px 36px rgba(4, 10, 24, 0.40), 0 2px 8px rgba(4, 10, 24, 0.22);
+  --v12-shadow-subcard: 0 1px 3px rgba(15, 23, 42, 0.04);
+}

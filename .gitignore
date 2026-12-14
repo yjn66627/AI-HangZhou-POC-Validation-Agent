@@ -36,7 +36,11 @@ __pycache__/
 *.so
 .Python
 build/
+!desktop/build/
+!desktop/build/**
 dist/
+!frontend/dist/
+!frontend/dist/**
 *.egg-info/
 .eggs/
 venv/
